@@ -1,0 +1,53 @@
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  max-width: 500px;
+  width: 100%;
+  text-align: center;
+}
+
+button {
+  background: #059669;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  margin: 5px;
+}
+
+button.secondary { background: #94a3b8; }
+
+.option {
+  display: block;
+  background: #f1f5f9;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 10px;
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+
+.option.selected {
+  border-color: #059669;
+  background: #d1fae5;
+}
+
+.progress-bar-container { height: 8px; background: #e2e8f0; border-radius: 4px; margin-bottom: 20px; }
+.progress-bar-fill { height: 100%; background: #10b981; border-radius: 4px; transition: 0.3s; }
+
+.result-item.correct { border-left: 5px solid #10b981; background: #f0fdf4; padding: 10px; margin: 10px 0; text-align: left; }
+.result-item.wrong { border-left: 5px solid #ef4444; background: #fef2f2; padding: 10px; margin: 10px 0; text-align: left; }
